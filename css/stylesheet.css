@@ -1,0 +1,763 @@
+body{
+    margin: 0; padding-top: 140px;  
+}
+html{
+    scroll-behavior: smooth; 
+}
+div{
+    margin: 0 0 ;
+}
+.font-h1 h1, .font-h1 h1 a{
+    font-size: 38px; line-height: 46px; color: #000; text-decoration: none;
+}
+h1, h2, h3, h4, h5, h6, .font-h1 h1 a{
+    font-family: "Abril Fatface", serif; font-weight: 300; margin: 0 0; 
+}
+p, a, span, li{
+    font-family: "Quicksand", serif; 
+    /* font-size: 18px; line-height: 30px; */
+}
+h4 span, h5 span, h6 span{
+    font-family: "Abril Fatface", serif
+}
+p{
+    margin-top: 0px; margin-bottom: 10px; 
+}
+p:last-child{
+    margin-bottom: 30px;
+}
+li {
+    text-align: left; list-style: none;
+}
+ul{
+    padding-left: 10px; margin-top: 0;
+}
+code {
+    padding: 30px 20px; display: block; font-size: 18px; margin: 5px 0 40px 0;border: 1px solid #ccc; text-align: center; line-height: 28px;
+}
+code.text-left, .project-section .text-left {
+    text-align: left;
+}
+.red-text{
+    color: #ff0000; font-size: 18px; line-height: 28px;
+}
+.context-font h5, .context-font h6{
+    background-color: #fff !important; color: #000 !important; font-weight: 400; font-size: 18px !important; padding: 0 0 05px 0 !important;  border-bottom: 1px solid #ccc
+}
+.context-font{
+    padding: 20px; border: 1px solid #ccc; margin-bottom: 40px;
+}
+.context-font p, .context-font li,.context-font  a, .context-font span {
+    font-size: 14px !important;
+}
+.context-font ul{
+    padding-left: 20px !important;
+}
+.context-font ul li{
+    list-style: disc 
+}
+.context-font p{
+    margin-bottom: 05px !important;
+}
+.bottom-line{
+    width: 100%; border-bottom: 1px solid #ccc; padding-bottom: 10px;
+}
+.font-h5 h5{
+    font-size: 25px; line-height: 33px; margin-top: 10px;
+}
+.font-h4 h4{
+    font-size: 28px; line-height: 36px
+} 
+.font-h2 h2{
+    font-size: 42px; line-height: 48px
+}
+.container{
+    width: 100%; max-width: 1210px; padding: 0 20px; margin: 0 auto;
+}
+.color-purple{
+    color: rgb(154, 61, 247);
+}
+.story, .edu, .skills, .exp, .projects, .certi, .project-section{
+    padding: 100px 0;
+}
+.story h2, .edu h2, .skills h2, .exp h2, .projects h2, .certi h2, .project-section h2{
+    text-align: center; padding-bottom: 15px;  margin-bottom: 20px;
+}
+.center-line{
+    position: relative;
+}
+.center-line::after{
+    position: absolute; content: ''; height: 2px; width: 100px; background-color:  rgb(154, 61, 247); left: 50%; transform: translateX(-50%); bottom: 0px;
+}
+.width-750{
+    max-width: 750px; margin: 20px  auto 10px auto; text-align: center;
+}
+.font-22{
+    font-size: 22px; line-height: 32px;
+}
+.btn-style a{
+    text-decoration: none; color: #fff; background-color: rgb(154, 61, 247); padding: 14px 20px; border-radius: 20px; transition: all 0.4s ease-in-out;
+}
+.btn-style a:hover{
+    background-color: #fff; border: 1px solid rgb(154, 61, 247); color: #000
+}
+
+
+
+.header{
+    position: fixed;
+width: 100%;
+top: 0; transition: all 0.4s ease-in-out; z-index: 9;
+}
+.header .container{
+    display: flex; justify-content: space-between; align-items: center;
+}
+.header.sticky{
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px); background-color: rgba(255, 255, 255, 0.5);
+    border-bottom: 1px solid #000;
+}
+.header.sticky .gg_index-links{
+    padding: 25px 0;
+}
+.gg_index-links {
+    display: flex; list-style: none; padding: 40px 0; justify-content: space-between; transition: all 0.4s ease-in-out; margin-bottom: 0;
+}
+.gg_index-links li{
+    margin: 0 5px
+}
+.gg_index-links li a{
+    font-size: 20px;  color: #000;text-decoration: none; padding: 15px 20px;
+    border-radius: 25px; transition: all 0.4s ease-in-out;
+}
+.gg_index-links li a:hover, .gg_index-links .current-page a{
+    background-color: rgb(154, 61, 247); color: #fff;
+}
+.title{
+    width: 40%;
+}
+.navigation{
+    width: 60%;
+}
+
+
+
+.banner-inner {
+    display: flex; flex-wrap: wrap; justify-content: center; align-items: center; padding: 220px 0; justify-content: space-around;
+}
+.banner-inner .left-part, .banner-inner .rgt-part{
+    width: 50%; text-align: center;
+}
+.banner-inner figure{
+    height: 400px;
+    width: 400px; position: relative; cursor: pointer;
+    margin: 0 auto; border-radius: 50%; overflow: hidden; box-shadow: 1px 2px 20px rgba(0, 0, 0, 0.3);
+
+}
+.banner-inner figure img{
+    max-height: 100%; height: 100%; object-fit: cover; object-position: top center; width: 400px;
+}
+.banner-inner h4{
+    margin-bottom: 5px; padding-bottom: 5px;
+}
+.banner-inner h2{
+    margin-bottom: 15px; padding-bottom: 15px; 
+}
+.rgt-part p{
+     font-size: 16px; line-height: 26px; margin-top: 25px;
+}
+.socials li img{
+    max-height: 30px; transition: all 0.4s ease-in-out;
+}
+.socials li:hover img{
+    filter: brightness(1); transform: scale(1.3);
+}
+.socials li {
+    width: 50px;
+}
+.socials{
+    padding-left: 0; list-style: none; display: flex; justify-content: center; margin-top: 100px 
+}
+.skills img{
+    max-height: 50px !important; 
+}
+.skills .socials li {
+    width: 65px;
+}
+
+#video-content {
+    position: fixed;
+    height: 100%;
+    width: 100vw;
+    z-index: -1;
+    opacity: 0;
+    display: none;
+    transition: all 0.4s ease-in-out;
+    background-color: rgba(0, 0, 0, 0.7);
+    top: 0;
+    left: 0;
+}
+#video-content iframe{
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    position: absolute;
+}
+.video-popup{
+    overflow: hidden;
+}
+.video-popup #video-content{
+ z-index: 10; opacity: 1; display: block;
+}
+#close{
+    top: 50px;
+right: 50px;
+position: absolute; cursor: pointer;
+}
+#close img{
+max-height: 40px;
+}
+.yt-icon{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+.yt-icon img{
+    width: auto; max-width: 80px; 
+}
+
+
+
+.grid-design {
+    padding-left: 0; list-style: none; display: flex; flex-wrap: wrap; margin: 0 -3%; justify-content: center;
+}
+.grid-design li{
+    width: 27.3%;
+  padding: 0 3%; text-align: center; margin-top: 40px;
+}
+.grid-design li img{
+    height: auto; max-height: 100px
+}
+.grid-design figure{
+    margin-bottom: 5px;
+}
+.grid-design p {
+    margin-top: 0; line-height: 32px;
+}
+
+
+
+.edu-grid {
+    display: flex; justify-content: space-between; margin-top: 40px; padding: 30px 30px; box-shadow: 1px 2px 10px rgba(0, 0, 0, 0.15); border-radius: 40px
+}
+.edu-grid span{
+    display: block 
+}
+.edu-grid h3{
+    font-size: 25px; line-height: 35px;
+}
+.subtitle1{
+    color: rgba(0, 0, 0, 0.6); font-size: 16px; margin-bottom: 20px; line-height: 24px;
+}
+.year-style{
+    font-weight: 600; color: rgba(0, 0, 0, 0.6);
+}
+.subtitle2{
+    color: rgb(154, 61, 247);font-size: 16px; line-height: 22px;
+}
+
+
+.tablets_gg {
+    padding-left: 0; list-style: none; display: flex; justify-content: center; padding-top: 30px; flex-wrap: wrap; margin: 0 0;
+}
+.tablets_gg li{
+   font-family: "Quicksand", serif; font-size: 18px;  line-height: 30px; padding: 10px 20px; border: 1px solid #000; margin: 0 7px 14px 7px; border-radius: 20px; transition: all 0.4s ease-in-out 
+}
+.tablets_gg li:hover{
+    background-color: rgb(154, 61, 247); color: #fff; border: 1px solid rgb(154, 61, 247);
+}
+
+
+.exp .rgt-part {
+    position: absolute; right: 30px; text-align: right;
+}
+.exp .edu-grid span{
+    display: inline-block 
+}
+.exp .edu-grid {
+    position: relative; 
+}
+.exp .subtitle2{
+    margin-bottom: 20px; display: block;
+}
+.exp .edu-grid {
+    position: relative 
+}
+.exp .edu-grid::after{
+    position: absolute; content: ''; width: 40px; height: 2px; background-color: rgba(0, 0, 0, 0.19); left: 50%; transform: translateX(-50%); bottom: -21px; transform: rotate(90deg) 
+}
+.exp .edu-grid:last-child::after{
+    opacity: 0
+}
+
+
+.projects .rgt-part img{
+    max-height: 330px;
+    height: auto;
+    margin-right: 0;
+
+}
+.projects .rgt-part{
+    width: 50%;
+    text-align: right;padding-left: 30px;
+
+}
+.projects .left-part{
+    width: 50%
+}
+.projects .edu-grid{
+    display: flex; justify-content: space-between 
+}
+.projects .subtitle1{
+    margin-top: 10px
+}
+.projects .left-part{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.projects  .edu-grid:nth-child(even){
+    flex-direction: row-reverse; 
+}
+.projects .edu-grid:nth-child(even) .rgt-part {
+    text-align: left; padding-right: 30px; padding-left: 0;
+
+}
+
+
+.project-section{
+    text-align: center; 
+}
+.project-section iframe{
+    box-shadow: 1px 2px 15px #ccc;
+    border-radius: 40px
+}
+
+
+.grid-mn-3 .edu-grid {
+    width: 27.3%;
+    padding: 30px 20px;
+}
+.grid-mn-3 .edu-grid img{
+    max-height: 250px; max-width: 100%;
+}
+.grid-mn-3 {
+    display: flex; flex-wrap: wrap; justify-content: space-around 
+}
+.grid-mn-3 figure{
+    margin: 10px 0 0 0;
+}
+.certi h4{
+    font-family: "Quicksand", serif; font-size: 20px;  line-height: 30px; font-weight: 600;
+}
+.certi{
+    padding-bottom: 200px;
+}
+.certi .subtitle2{
+    margin-top: 0; 
+}
+.certi .subtitle1 svg{
+    max-height: 27px; position: absolute; left: 0; width: 25px; top: 0px
+}
+.certi .subtitle1{
+    display: flex; position: relative; padding-left: 30px; line-height: 23px;
+}
+.certi .top{
+    height: 160px;
+}
+
+
+.footer{
+    background-color: rgb(154, 61, 247);padding: 10px 20px;
+}
+.footer p{
+    text-align: center; margin: 0; color: #fff; font-size: 14px;
+}
+
+
+/* project page accordion css  */
+.accordion-item{
+    border-bottom: 1px solid #ccc;
+}
+.accordion-content { 
+    display: none; padding: 20px 20px 40px 20px; text-align: left;
+}
+.accordion-content ul{
+    padding-left: 0;
+}
+.accordion-content ul li{
+    margin-bottom: 5px;
+}
+.accordion-content img{
+    max-width: 100%; margin-bottom: 20px; display: inline-block;
+}
+.accordion-header { 
+    cursor: pointer; padding: 35px 15px; background-color: #fff; display: flex; justify-content: space-between; align-items: center;
+    font-weight: bold;
+}
+.accordion-header.active {
+    background-color: #fff; 
+}
+.accordion-icon { 
+    margin-left: auto; font-weight: 100; font-size: 30px;
+}
+.accordion-content h5 {
+    font-size: 23px;
+    line-height: 33px;
+    padding-top: 10px;
+    font-family: "Quicksand", serif;
+    font-weight: 700;
+    color: #9a3df7;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+
+}
+.accordion-content h6 {
+    font-size: 20px;
+    line-height: 33px;
+    font-family: "Quicksand", serif;
+    font-weight: 700;
+}
+.nested-ul-styles ul{
+    padding-left: 15px
+}
+.nested-ul-styles ul li{
+    list-style:  none; 
+}
+.nested-ul-styles ol > li{
+    list-style: unset;
+}
+.accordion p, .accordion li{
+    font-size: 18px; line-height: 30px;
+}
+.accordion p{
+    margin-bottom: 15px;
+}
+.accordion p:last-child{
+    margin-bottom: 25px;
+}
+/* project page accordion css  */ 
+
+
+/* work page styles  */
+.work-styles h1{
+    margin-bottom: 50px; padding-bottom: 20px;
+}
+.work-styles .line-styles-work li{
+    font-size: 23px;
+    line-height: 33px;
+    margin-bottom: 20px
+}
+.work-styles .line-styles-work li:last-child{
+    margin-bottom: 0
+}
+.work-styles .line-styles-work{
+    margin-bottom: 50px;
+    padding-left: 0;
+}
+.work-styles h2{
+    font-size: 34px;
+    line-height: 44px;
+    padding-bottom: 0;
+}
+.work-styles p {
+    font-size: 20px;
+    line-height: 32px;
+    text-align: left;
+}
+.work-styles h3{
+    font-size: 28px;
+    line-height: 38px;
+    text-align: left;
+    padding-top: 20px;
+    padding-bottom: 10px
+}
+body .work-styles .line-styles-work-inner li{
+    font-size: 20px !important;
+    line-height: 32px;
+    margin-bottom: 15px;
+    padding-left: 0;
+}
+body .work-styles .line-styles-work-inner li li{
+    padding-left: 20px;
+}
+.work-styles code {
+padding: 0 05px !important;
+display: inline-block !important;
+margin: 0 !important;
+background-color: #eee;
+border-radius: 5px;
+text-align: left;
+}
+.work-styles code.width100{
+    width: 100%;
+}
+.iframe-with-title iframe {
+    margin-top: 10px; margin-bottom: 30px;
+}
+.space-60{
+    padding-bottom: 60px;
+}
+.space-40{
+    padding-bottom: 40px;
+}
+.space-20{
+    padding-bottom: 20px;
+}
+.end-line{
+    text-align: center; padding: 20px 0; font-size: 30px;
+}
+.iframe-heading-border h3{
+    border-bottom: 1px solid #000;
+}
+img{
+    padding-top: 10px; padding-bottom: 15px;
+}
+
+
+
+@media screen and (max-width:1199px){
+    .banner-inner figure {
+        height: 300px;
+        width: 300px;
+    }
+    .banner-inner figure img {
+        width: 300px;
+    }
+    .story, .edu, .skills, .exp, .projects, .certi, .project-section{
+        padding: 70px 0;
+    }
+    .certi{
+        padding-bottom: 130px;
+    }
+    .banner-inner {
+         padding: 160px 0; 
+    }
+    .projects .rgt-part img {
+        max-height: 270px;
+    }
+    .project-section iframe{
+        width: 950px !important;
+    }
+    .certi .top {
+        height: 180px;
+    }
+    .title {
+        width: 30%;
+    }
+    .navigation {
+        width: 70%;
+    }
+    .container {
+        max-width: 94%;
+    }
+    .grid-design li img {
+        max-height: 90px;
+    }
+}
+@media screen and (max-width:1024px){
+    .header .container {
+        flex-direction: column; padding-top: 30px; transition: all 0.4s ease-in-out;
+    }
+    .gg_index-links li a, .tablets_gg li, .btn-style a {
+        padding: 10px 15px;
+    }
+    .title {
+        width: 100%; text-align: center;
+    }
+    .title  h1{
+        margin-bottom: 15px;
+    }
+    .navigation {
+        width: 100%;
+    }
+    .gg_index-links{
+        padding: 0 0 20px 0;
+    }
+    .sticky.header .container {
+        padding-top: 15px;
+    }
+    .sticky.header .gg_index-links{
+        padding: 0 0 0px 0;
+    }
+    .sticky.header {
+        top: -70px;
+    }
+    .story, .edu, .skills, .exp, .projects, .certi, .project-section{
+        padding: 60px 0;
+    }
+    .certi{
+        padding-bottom: 100px;
+    }
+    .banner-inner {
+         padding: 80px 0; 
+    }
+    .banner-inner {
+        flex-direction: column;
+    }
+    .banner-inner .left-part {
+        padding-bottom: 30px;
+    }
+    .banner-inner .left-part, .banner-inner .rgt-part{
+        width: 100%;
+    }
+    .grid-design li {
+        width: 45%;
+        padding: 0 2%;
+        margin-top: 20px;
+    }
+    .grid-design li img {
+        max-height: 80px;
+    }
+    .projects .rgt-part img {
+        max-height: 200px;
+    }
+    .project-section iframe{
+        width: 700px !important; height: 550px !important;
+    }
+    .font-h2 h2 {
+        font-size: 35px;
+        line-height: 43px;
+    }
+    .edu-grid h3 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+    .projects .subtitle1 {
+        line-height: 24px;
+    }
+    .grid-mn-3 .edu-grid {
+        width: 41.3%;
+        margin-top: 20px;
+    }
+    .exp .edu-grid::after {
+        width: 40px;
+        bottom: -21px;
+    }
+    .font-22 {
+        font-size: 20px;
+        line-height: 32px;
+    }
+    .center-line::after {
+        width: 60px;
+    }
+    .certi .top {
+        height: 150px;
+    }
+}
+@media screen and (max-width:767px){
+    .font-h1 h1, .font-h1 h1 a {
+        font-size: 33px;
+        line-height: 41px;  
+    }
+    .gg_index-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .gg_index-links li {
+        display: flex;
+    }
+    .sticky .gg_index-links{
+        margin-bottom: 15px;
+    }
+    .story, .edu, .skills, .exp, .projects, .certi{
+        padding: 120px 0 0 0;
+    }
+    .certi{
+        padding-bottom: 120px;
+    }
+    body {
+        padding-top: 210px;
+    }
+    .banner-inner{
+        padding-bottom: 0;
+    }
+    .rgt-part{
+        width: 250px;
+    }
+    .grid-design li {
+        width: 85%;
+    }
+    .edu-grid {
+        margin-top: 20px;
+        padding: 20px 20px;
+    }
+    .projects .edu-grid, .projects .edu-grid:nth-child(even) {
+        flex-direction: column-reverse;
+    }
+    .projects .left-part {
+        width: 100%;
+    }        
+    .projects .rgt-part {
+        width: 100%;
+        padding-left: 0px;
+        padding-bottom: 20px; 
+    }
+    .projects .edu-grid:nth-child(even) .rgt-part, .projects .edu-grid:nth-child(odd) .rgt-part{
+        text-align: center;
+    }
+    .projects .rgt-part img {
+        max-height: 240px;
+    }
+    .project-section iframe{
+         width: 500px !important;height: 350px !important;
+    }
+    .grid-mn-3 .edu-grid {
+        width: 90%;
+    }
+    .grid-mn-3 figure {
+        margin: 0px 0 0 0;
+        text-align: center;
+    }
+    .certi .top {
+        height: auto;
+    }
+    .edu-grid .left-part{
+        width: 100%;
+    }
+    .gg_index-links li a, .tablets_gg li, .btn-style a {
+        padding: 7px 11px;
+    }
+    .gg_index-links li a {
+    font-size: 18px;
+    }
+    .exp .edu-grid::after {
+        width: 19px;
+        bottom: -11px;
+    }
+}
+@media screen and (max-width:567px){
+    .project-section iframe{
+         width: 300px !important;
+    }
+    .gg_index-links li a {
+        font-size: 15px; 
+    }
+    .gg_index-links li a, .tablets_gg li, .btn-style a {
+        padding: 5px 7px;
+    }
+    .edu-grid {
+        flex-direction: column;
+    }
+    .rgt-part {
+        margin-top: 20px; width: 100%;
+    }
+    .exp .rgt-part {
+        position: relative;
+        right: inherit;
+        text-align: left;
+    }
+
+}
