@@ -375,7 +375,7 @@ max-height: 40px;
     display: flex; position: relative; padding-left: 30px; line-height: 23px;
 }
 .certi .top{
-    height: 160px;
+    height: 120px;
 }
 
 
@@ -552,7 +552,7 @@ img{
         width: 950px !important;
     }
     .certi .top {
-        height: 180px;
+        height: 120px;
     }
     .title {
         width: 30%;
@@ -654,7 +654,7 @@ img{
         width: 60px;
     }
     .certi .top {
-        height: 150px;
+        height: 130px;
     }
 }
 @media screen and (max-width:767px){
